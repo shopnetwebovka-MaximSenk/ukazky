@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pánské kadeřnictví Renata Severová, Pardubice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f1d1a;--paper:#f3efe7;--line:#d8d1c3;--brass:#9a6b2f;--mute:#6d675c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Work Sans',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:17px}
+.banner{background:var(--ink);color:var(--paper);font-size:14px;text-align:center;padding:9px 16px}
+header{max-width:1040px;margin:0 auto;padding:22px 24px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line)}
+header b{font-family:'Libre Caslon Text',serif;font-size:19px}
+header a{color:var(--ink);text-decoration:none;font-weight:500;font-variant-numeric:tabular-nums}
+.hero{max-width:1040px;margin:0 auto;padding:64px 24px 72px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-family:'Libre Caslon Text',serif;font-weight:400;font-size:clamp(36px,5.4vw,60px);line-height:1.08;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero p{margin-top:22px;max-width:460px;color:var(--mute)}
+.btn{display:inline-block;margin-top:30px;background:var(--ink);color:var(--paper);padding:14px 26px;text-decoration:none;font-weight:500}
+.ticket{background:#fbf9f4;border:1px solid rgba(31,29,26,.18);padding:28px 28px 24px;position:relative;}
+.ticket:before{content:"";position:absolute;left:0;right:0;top:56px;border-top:1px solid rgba(31,29,26,.12)}
+.ticket small{font-size:14px;color:var(--mute)}
+.ticket h2{font-family:'Libre Caslon Text',serif;font-size:21px;margin:2px 0 26px}
+.ticket dl{display:grid;grid-template-columns:auto 1fr;gap:9px 18px;font-size:16px}
+.ticket dt{font-weight:500}.ticket dd{text-align:right;font-variant-numeric:tabular-nums}
+.ticket .off dt,.ticket .off dd{color:#a7a093;text-decoration:line-through}
+.ticket p{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+section{max-width:1040px;margin:0 auto;padding:56px 24px;border-top:1px solid var(--line)}
+section h2{font-family:'Libre Caslon Text',serif;font-size:30px;margin-bottom:26px}
+.rows{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.rows div{padding:6px 28px 6px 0}
+.rows h3{font-family:'Libre Caslon Text',serif;font-size:20px;margin-bottom:6px}
+.rows p{color:var(--mute);font-size:16px}
+.price{display:inline-block;margin-top:10px;font-size:14px;border-bottom:1px solid var(--brass)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact a{color:var(--ink)}
+.contact p{margin-bottom:8px}
+footer{max-width:1040px;margin:0 auto;padding:26px 24px 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero,.contact,.rows{grid-template-columns:1fr}.hero{padding-top:40px;gap:36px}.rows div{padding-bottom:20px}}
+</style>
+</head>
+<body>
+<div class="banner">Ukázka webu připravená zdarma pro Pánské kadeřnictví Renata Severová</div>
+<header><b>Renata Severová</b><a href="tel:+420606224285">606 224 285</a></header>
+
+<div class="hero">
+  <div>
+    <h1>Pánské kadeřnictví <em>v Pardubicích</em></h1>
+    <p>Klidné místo na Sladkovského ulici, kam se chodí na pořádný střih. Objednáváme předem, takže na vás máme čas.</p>
+    <a class="btn" href="tel:+420606224285">Objednat se telefonem</a>
+  </div>
+  <aside class="ticket">
+    <small>Otevírací doba</small>
+    <h2>Sladkovského 1882</h2>
+    <dl>
+      <dt>Pondělí</dt><dd>9:00–17:00</dd>
+      <dt>Úterý</dt><dd>9:00–16:00</dd>
+      <dt class="x">Středa</dt><dd>zavřeno</dd>
+      <dt>Čtvrtek</dt><dd>9:00–17:00</dd>
+      <dt>Pátek</dt><dd>9:00–12:00</dd>
+    </dl>
+    <p>Pouze na objednávku. Platba v hotovosti.</p>
+  </aside>
+</div>
+
+<section id="sluzby">
+  <h2>Co u nás zažijete</h2>
+  <div class="rows">
+    <div><h3>Pánský střih</h3><p>Střih na míru podle vašich vlasů a toho, jak se o ně chcete starat doma.</p><span class="price">Cena podle ceníku 2027</span></div>
+    <div><h3>Holičské služby</h3><p>Úpravy a zkrácení, které drží tvar i po několika týdnech.</p><span class="price">Cena podle ceníku 2027</span></div>
+    <div><h3>Objednání</h3><p>Zavolejte, nebo napište přes Messenger či Instagram. Termín domluvíme předem.</p><span class="price">doplníme podle vás</span></div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <h2>Kontakt</h2>
+  <div class="contact">
+    <div>
+      <p><b>Pánské kadeřnictví Renata Severová</b></p>
+      <p>Sladkovského 1882<br>530 02 Pardubice</p>
+      <p><a href="tel:+420606224285">606 224 285</a></p>
+    </div>
+    <div>
+      <p>Instagram: panskekadernictvi_r.severova</p>
+      <p>Facebook: Pánské kadeřnictví Renata Severová Pardubice</p>
+      <p style="color:var(--mute);font-size:15px">Hodnocení na Googlu 4,9 z 5 (39 recenzí).</p>
+    </div>
+  </div>
+</section>
+<footer>Ukázka webu, texty a ceník doplníme podle vašich podkladů.</footer>
+</body>
+</html>
