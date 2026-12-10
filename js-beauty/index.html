@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JS Beauty, kosmetika Vyškov</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2a1f27;--bg:#faf6f2;--plum:#6a2c4f;--line:#e4d9d3;--mute:#7b6c74}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Hanken Grotesk',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px}
+.banner{background:var(--plum);color:#fff;font-size:14px;text-align:center;padding:9px 16px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+nav b{font-family:'Gloock',serif;font-size:24px;color:var(--plum)}
+nav a{color:var(--ink);text-decoration:none;font-weight:500}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:36px 0 80px}
+.hero h1{font-family:'Gloock',serif;font-weight:400;font-size:clamp(38px,5.6vw,64px);line-height:1.05}
+.hero p{margin:22px 0 30px;color:var(--mute);max-width:430px}
+.btn{display:inline-block;background:var(--plum);color:#fff;text-decoration:none;font-weight:500;padding:14px 26px;border-radius:4px}
+.frame{aspect-ratio:4/5;border:1px solid var(--plum);position:relative;display:flex;align-items:flex-end;padding:26px}
+.frame:before{content:"";position:absolute;inset:12px;border:1px solid var(--line)}
+.frame blockquote{position:relative;font-family:'Gloock',serif;font-size:26px;line-height:1.25;color:var(--plum)}
+.frame small{display:block;margin-top:8px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:var(--mute)}
+h2{font-family:'Gloock',serif;font-weight:400;font-size:32px;margin-bottom:28px}
+.list{border-top:1px solid var(--ink)}
+.item{display:grid;grid-template-columns:70px 1fr auto;gap:12px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.item span{font-family:'Hanken Grotesk',sans-serif;color:var(--mute);font-size:15px;font-variant-numeric:tabular-nums}
+.item h3{font-size:19px;font-weight:500}
+.item p{color:var(--mute);font-size:16px}
+.item em{font-style:normal;font-size:14px;color:var(--mute)}
+section{padding:70px 0 0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p{color:var(--mute);margin-bottom:12px}
+.contact a{color:var(--plum)}
+footer{margin-top:80px;padding:26px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:760px){.hero,.about{grid-template-columns:1fr}.item{grid-template-columns:44px 1fr}.item em{grid-column:2}}
+</style>
+</head>
+<body>
+<div class="banner">Ukázka webu připravená zdarma pro JS Beauty</div>
+<div class="wrap">
+<nav><b>JS Beauty</b><a href="tel:+420725247701">725 247 701</a></nav>
+
+<div class="hero">
+  <div>
+    <h1>Péče o pleť, řasy a obočí ve Vyškově</h1>
+    <p>Kosmetika Medik8, lash lifting a laminace obočí. Objednáte se telefonem, e-mailem nebo zprávou na Facebooku.</p>
+    <a class="btn" href="tel:+420725247701">Rezervovat termín</a>
+  </div>
+  <div class="frame"><span style="position:absolute;top:28px;left:28px;font-size:14px;color:#7b6c74">Zde budou vaše fotografie</span><blockquote>Jana Spišarová<small>Kosmetika Medik8</small></blockquote></div>
+</div>
+
+<section>
+  <h2>Ošetření</h2>
+  <div class="list">
+    <div class="item"><span>01</span><div><h3>Kosmetika Medik8</h3><p>Ošetření pleti s kosmetikou Medik8.</p></div><em>cena podle ceníku 2027</em></div>
+    <div class="item"><span>02</span><div><h3>Lash lifting</h3><p>Natočení a zvýraznění vlastních řas.</p></div><em>cena podle ceníku 2027</em></div>
+    <div class="item"><span>03</span><div><h3>Laminace obočí</h3><p>Upravený tvar a vzhled obočí.</p></div><em>cena podle ceníku 2027</em></div>
+    <div class="item"><span>04</span><div><h3>Mikrojehličkování</h3><p>Novinka v nabídce, pro lepší strukturu pleti.</p></div><em>cena podle ceníku 2027</em></div>
+  </div>
+</section>
+
+<section class="about">
+  <div>
+    <h2>Jak to probíhá</h2>
+    <p>Napíšete nebo zavoláte, domluvíme termín a přijdete na Nádražní. Aktuální novinky najdete na Facebooku.</p>
+    <p>Hodnocení na Facebooku: doporučuje 100 % (6 recenzí). Na Googlu 5,0 z 5.</p>
+  </div>
+  <div class="contact">
+    <h2>Kontakt</h2>
+    <p><b>JS Beauty</b><br>Nádražní 238/7<br>682 01 Vyškov</p>
+    <p><a href="tel:+420725247701">725 247 701</a><br><a href="mailto:janaspisarova@gmail.com">janaspisarova@gmail.com</a></p>
+  </div>
+</section>
+<footer>Ukázka webu, ceník a fotografie doplníme podle vašich podkladů.</footer>
+</div>
+</body>
+</html>
